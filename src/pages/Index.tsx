@@ -11,6 +11,7 @@ import PremiumProducts from "@/components/PremiumProducts";
 import FlexibleFinancing from "@/components/FlexibleFinancing";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import Chatbot from "@/components/Chatbot";
 
 const Index = () => {
   return (
@@ -20,17 +21,18 @@ const Index = () => {
         <Hero />
         <Products />
         <Features />
-         <ForBusinesses />
-      <SuccessStories />
-      <Features />
-      <DigitalAdvantage />
-      <PremiumProducts />
-      <FlexibleFinancing />
+        <ForBusinesses />
+        <SuccessStories />
+        <Features />
+        <DigitalAdvantage />
+        <PremiumProducts />
+        <FlexibleFinancing />
         <About />
         <FAQ />
         {/* <Contact /> */}
       </main>
       <Footer />
+      <Chatbot />
     </div>
   );
 };
