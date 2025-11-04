@@ -45,7 +45,7 @@ const Products = () => {
             Shop by Category
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Discover our comprehensive range of construction materials
+            From Steel to Tiles, Cement to Chemicals, we cover all your raw material requirements on one smart platform
           </p>
         </motion.div>
 

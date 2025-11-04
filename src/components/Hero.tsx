@@ -18,13 +18,12 @@ const Hero = () => {
             className="text-white"
           >
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-              Build Smart.
+              Empowering Businesses,
               <br />
-              Buy Smarter.
+              Enabling the Future
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Your one-stop digital procurement platform for construction
-              materials.
+              Simplified raw material procurement for businesses that drive the nation&apos;s growth engine.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button

@@ -33,14 +33,10 @@ const About = () => {
               About Our Platform
             </h2>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              We simplify construction procurement by connecting buyers and
-              suppliers on a unified digital platform. Our mission is to
-              transform the way the construction industry sources materials.
+              Birla Pivot was born to address an urgent need in India&apos;s business landscape: simplified raw material procurement for businesses that drive the nation&apos;s growth engine.
             </p>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              With years of industry expertise and cutting-edge technology, we
-              provide a seamless experience that saves time, reduces costs, and
-              ensures quality at every step.
+              Backed by the Aditya Birla Group, our tech-enabled platform, combined with decades of industry experience, aims to make procurement efficient, more transparent, hassle-free, and trustworthy.
             </p>
             <div className="grid grid-cols-2 gap-6 mt-8">
               <div>
